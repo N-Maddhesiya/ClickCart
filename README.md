@@ -56,9 +56,9 @@ Many beginner e-commerce projects only demonstrate frontend design without compl
 - Reusable Components
 
 ---
-![Alt text](Screenshot(321).png)
-![Alt text](Screenshot(322).png)
-![Alt text](Screenshot(323).png)
+![Home](Screenshot%20(321).png)
+![Home](Screenshot%20(322).png)
+![Home](Screenshot%20(323).png)
 
 ## Tech Stack
 
