@@ -1,7 +1,7 @@
 # ClickKart
 
 ClickKart is a full-stack MERN e-commerce platform that enables users to browse products, manage shopping carts and wishlists, place orders, and securely authenticate. It also provides an admin dashboard for managing products, orders, users, and platform analytics.
-![Alt text](images/Screenshot(320).png)
+![Alt text](Screenshot(320).png)
 
 ## Problem Statement
 
